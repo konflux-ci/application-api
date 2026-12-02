@@ -6,6 +6,7 @@ metadata:
 rules:
 - apiGroups:
   - appstudio.redhat.com
+  - konflux-ci.dev
   resources:
   - snapshots
   verbs:
@@ -14,6 +15,7 @@ rules:
   - watch
 - apiGroups:
   - appstudio.redhat.com
+  - konflux-ci.dev
   resources:
   - snapshots/status
   verbs:
